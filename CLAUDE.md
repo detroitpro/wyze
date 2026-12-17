@@ -56,3 +56,7 @@ uv run wyzectl --help
 Work happens in GitHub issues and pull requests on `detroitpro/wyze`. One issue per bug or
 feature; the PR closes it. CI (`.github/workflows/ci.yml`) must be green before merge. Releases
 are tags `vX.Y.Z` with the version bumped in `pyproject.toml` and `src/wyzectl/__init__.py`.
+
+Shared agent skills (Matt Pocock's engineering set, ponytail, council, discord-ask, here-now,
+agentlog, forgejo-ci-logs, fleet-shared-files) come from heka's fleet skills, installed per user
+on every agent host. This repository has no skill folders of its own.
